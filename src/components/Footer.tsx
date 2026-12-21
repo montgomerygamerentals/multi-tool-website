@@ -86,6 +86,12 @@ export default function Footer() {
             Contact
           </Link>
           <Link
+            href="/terms"
+            className="hover:text-indigo-600 dark:hover:text-indigo-400"
+          >
+            Terms
+          </Link>
+          <Link
             href="/tools"
             className="hover:text-indigo-600 dark:hover:text-indigo-400"
           >

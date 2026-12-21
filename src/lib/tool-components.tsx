@@ -97,6 +97,11 @@ import PrintableCalendar from "@/components/tools/PrintableCalendar";
 import RatioProportionCalculator from "@/components/tools/RatioProportionCalculator";
 import ScientificCalculator from "@/components/tools/ScientificCalculator";
 import SellerFeeCalculator from "@/components/tools/SellerFeeCalculator";
+import EtsyDigitalDownloadFeeCalculator from "@/components/tools/EtsyDigitalDownloadFeeCalculator";
+import PrintCostCalculator from "@/components/tools/PrintCostCalculator";
+import PodProfitCalculator from "@/components/tools/PodProfitCalculator";
+import AmazonFbaVsFbmCalculator from "@/components/tools/AmazonFbaVsFbmCalculator";
+import HeicToJpgUnder1Mb from "@/components/tools/HeicToJpgUnder1Mb";
 import SignatureGenerator from "@/components/tools/SignatureGenerator";
 import SlopeCalculator from "@/components/tools/SlopeCalculator";
 import TdeeCalculator from "@/components/tools/TdeeCalculator";
@@ -357,6 +362,7 @@ export const toolComponents: Record<string, ComponentType> = {
       heicSource
     />
   ),
+  "heic-to-jpg-under-1mb": HeicToJpgUnder1Mb,
   "heic-to-png": () => (
     <FormatConverter
       defaultOutputFormat="image/png"
@@ -379,16 +385,50 @@ export const toolComponents: Record<string, ComponentType> = {
   "printable-calendar-2026": () => <PrintableCalendar year={2026} />,
   "printable-calendar-2027": () => <PrintableCalendar year={2027} />,
   "printable-calendar-january-2027": () => (
-    <PrintableCalendar year={2027} month={1} />
+    <PrintableCalendar
+      year={2027}
+      month={1}
+      monthNotes={[
+        "Fri Jan 1 — New Year’s Day",
+        "Mon Jan 18 — Martin Luther King Jr. Day (US)",
+        "Use empty cells for resolution / habit checkboxes",
+      ]}
+    />
   ),
   "printable-calendar-february-2027": () => (
-    <PrintableCalendar year={2027} month={2} />
+    <PrintableCalendar
+      year={2027}
+      month={2}
+      monthNotes={[
+        "Non-leap February — 28 days only",
+        "Sun Feb 14 — Valentine’s Day",
+        "Mon Feb 15 — Presidents’ Day (US)",
+      ]}
+    />
   ),
   "printable-calendar-march-2027": () => (
-    <PrintableCalendar year={2027} month={3} />
+    <PrintableCalendar
+      year={2027}
+      month={3}
+      monthNotes={[
+        "Mon Mar 1 — month starts Monday",
+        "Sun Mar 14 — US daylight saving time begins (most states)",
+        "Wed Mar 17 — St. Patrick’s Day",
+        "Around Sat Mar 20 — March equinox (timezone-dependent)",
+      ]}
+    />
   ),
   "printable-calendar-april-2027": () => (
-    <PrintableCalendar year={2027} month={4} />
+    <PrintableCalendar
+      year={2027}
+      month={4}
+      monthNotes={[
+        "Thu Apr 1 — month starts Thursday (30 days)",
+        "Verify IRS tax deadline for 2027 (often around Apr 15)",
+        "Thu Apr 22 — Earth Day",
+        "Highlight a “documents week” before the tax deadline after printing",
+      ]}
+    />
   ),
   "image-to-text": ImageToText,
   "tdee-calculator": TdeeCalculator,
@@ -412,6 +452,10 @@ export const toolComponents: Record<string, ComponentType> = {
   ),
   "ebay-fee-calculator": () => <SellerFeeCalculator marketplace="ebay" />,
   "paypal-fee-calculator": () => <SellerFeeCalculator marketplace="paypal" />,
+  "etsy-digital-download-fee-calculator": EtsyDigitalDownloadFeeCalculator,
+  "3d-print-cost-calculator": PrintCostCalculator,
+  "pod-profit-calculator": PodProfitCalculator,
+  "amazon-fba-vs-fbm-calculator": AmazonFbaVsFbmCalculator,
   "video-to-mp3": VideoToMp3,
   "mp4-to-mp3": VideoToMp3,
   "video-compressor": VideoCompressor,

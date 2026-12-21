@@ -1,6 +1,9 @@
 import Link from "next/link";
+import AdUnit from "@/components/AdUnit";
+import RecommendedResources from "@/components/RecommendedResources";
 import RelatedTools from "@/components/RelatedTools";
 import ToolGuide from "@/components/ToolGuide";
+import { ADSENSE_SLOTS } from "@/lib/adsense";
 import {
   brandedTitle,
   CONTENT_UPDATED,
@@ -164,7 +167,13 @@ export default function ToolPageLayout({
 
       <div className="min-w-0">{children}</div>
 
+      <AdUnit slot={ADSENSE_SLOTS.toolMid} label="Advertisement" minHeight={100} />
+
       {guide ? <ToolGuide toolName={tool.name} guide={guide} /> : null}
+
+      <RecommendedResources slug={tool.slug} />
+
+      <AdUnit slot={ADSENSE_SLOTS.toolBottom} label="Advertisement" minHeight={100} />
 
       <RelatedTools tool={tool} />
     </div>

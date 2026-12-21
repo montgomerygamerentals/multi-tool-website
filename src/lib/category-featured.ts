@@ -3,6 +3,8 @@ import type { ToolCategory } from "@/lib/tools";
 /** High-impression or hub tools surfaced near the top of each category page. */
 export const featuredToolSlugsByCategory: Record<ToolCategory, string[]> = {
   calculators: [
+    "etsy-digital-download-fee-calculator",
+    "amazon-fba-vs-fbm-calculator",
     "roi-calculator",
     "down-payment-calculator",
     "budget-calculator",
@@ -12,6 +14,7 @@ export const featuredToolSlugsByCategory: Record<ToolCategory, string[]> = {
     "mortgage-calculator",
   ],
   "image-media": [
+    "heic-to-jpg-under-1mb",
     "png-to-webp",
     "aspect-ratio-finder",
     "image-compressor",

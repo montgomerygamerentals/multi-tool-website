@@ -1215,4 +1215,54 @@ export const toolExamples: Record<string, ToolExample[]> = {
       body: "A starter with three vowels (for example ADIEU or AUDIO) reveals a lot of letters; a consonant-heavy starter (STARE, CRANE) is the other school. Green = right letter, right place; yellow = in the word, wrong place. You have six tries. This is an independent practice game, not the New York Times daily.",
     },
   ],
+  "heic-to-jpg-under-1mb": [
+    {
+      title: "Visa photo portal with a 1 MB cap",
+      body: "A 4032×3024 iPhone HEIC is often 2–4 MB. Convert to JPEG, keep quality high if the file is already under 1 MB, and only scale down if a 1 MB binary cap still fails.",
+    },
+    {
+      title: "Scholarship form that rejects files over 200 KB",
+      body: "Choose the 200 KB preset. The tool binary-searches JPEG quality first; a busy photo may also need fewer pixels. Check the output preview before you submit.",
+    },
+  ],
+  "etsy-digital-download-fee-calculator": [
+    {
+      title: "$12 printable planner, organic sale",
+      body: "Listing $0.20 + 6.5% ($0.78) + 3% + $0.25 ($0.61) = $1.59 fees. With $0 product cost, net is $10.41 and margin is about 87%. A $3 download keeps far less after the same $0.45 fixed fees.",
+    },
+    {
+      title: "Same file sold through Offsite Ads at 15%",
+      body: "A $12 attributed sale adds $1.80 Offsite Ads. Total fees become $3.39 and net drops to $8.61. Use the 15% toggle when you model a worst-case ad-attributed order, not every sale.",
+    },
+  ],
+  "3d-print-cost-calculator": [
+    {
+      title: "48 g PLA planter, 3.5 hour print",
+      body: "A $22 / 1 kg spool puts material near $1.06. At 120 W and $0.16/kWh, electricity is about $0.07. After 8% failures, wear, and an 11% marketplace fee, a 40% margin price is usually several times filament cost — not “grams × a dollar.”",
+    },
+    {
+      title: "Failed supports on a figurine",
+      body: "If the slicer says 90 g including supports and you scrap about 1 in 10 prints, divide direct cost by 0.9. Ignoring failure rate underprices every keeper.",
+    },
+  ],
+  "pod-profit-calculator": [
+    {
+      title: "Etsy tee: $12.50 blank + $4.75 ship, sold at $28",
+      body: "Etsy blended fees near 9.5% + $0.45 leave contribution before ads. If that leftover is $8, break-even ROAS is 28 ÷ 8 = 3.5. A campaign at 2.5 ROAS loses money even though the ad dashboard shows sales.",
+    },
+    {
+      title: "Shopify hoodie at $54",
+      body: "Shopify Payments around 2.9% + $0.30 is a smaller cut than Etsy, but you pay for traffic yourself. Compare net after a planned ad spend per order, not just the fee percent.",
+    },
+  ],
+  "amazon-fba-vs-fbm-calculator": [
+    {
+      title: "Small standard gadget at $29.99",
+      body: "15% referral is $4.50 either way. If FBA fulfillment + storage is $4.95 and FBM postage + pick/pack is $6.65, FBA keeps more. Flip the inputs for a bulky SKU where FBA size-tier fees jump.",
+    },
+    {
+      title: "Handmade mug you already ship daily",
+      body: "If your FBM label is $4.20 and pack time is worth $0.80, compare that $5.00 to the FBA fee for the mug’s dimensions. Include storage if the SKU sits for months.",
+    },
+  ],
 };

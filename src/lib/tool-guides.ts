@@ -1,6 +1,7 @@
 import type { ToolGuide } from "./tool-guide-types";
 import { calculatorQualityGuides } from "./calculator-quality-guides";
 import { calendarQualityGuides } from "./calendar-quality-guides";
+import { newToolQualityGuides } from "./new-tool-quality-guides";
 import { priorityToolGuides } from "./priority-tool-guides";
 import { toolExamples } from "./tool-examples";
 
@@ -7295,6 +7296,7 @@ export function getToolGuide(slug: string): ToolGuide | undefined {
     priorityToolGuides[slug] ??
     calculatorQualityGuides[slug] ??
     calendarQualityGuides[slug] ??
+    newToolQualityGuides[slug] ??
     toolGuides[slug];
   if (!guide) return undefined;
   return {

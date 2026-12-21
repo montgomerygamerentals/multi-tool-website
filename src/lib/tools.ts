@@ -1204,6 +1204,14 @@ export const tools: Tool[] = [
     icon: "📱",
   },
   {
+    slug: "heic-to-jpg-under-1mb",
+    name: "HEIC to JPG Under 1MB",
+    description:
+      "Convert iPhone HEIC photos to JPEG and compress under 1 MB, 500 KB, or 200 KB for strict upload forms.",
+    category: "image-media",
+    icon: "📉",
+  },
+  {
     slug: "heic-to-png",
     name: "HEIC to PNG",
     description: "Convert HEIC/HEIF images to PNG in the browser.",
@@ -1463,6 +1471,38 @@ export const tools: Tool[] = [
       "Calculate PayPal goods-and-services fees from sale amount (rates as of 2026).",
     category: "calculators",
     icon: "💳",
+  },
+  {
+    slug: "etsy-digital-download-fee-calculator",
+    name: "Etsy Digital Download Fee Calculator",
+    description:
+      "Estimate Etsy fees and profit on digital downloads with $0 shipping, Offsite Ads, and a target-margin list price.",
+    category: "calculators",
+    icon: "💾",
+  },
+  {
+    slug: "3d-print-cost-calculator",
+    name: "3D Print Cost Calculator",
+    description:
+      "Price a 3D print from filament grams, electricity, printer wear, failure rate, marketplace fees, and target margin.",
+    category: "calculators",
+    icon: "🧱",
+  },
+  {
+    slug: "pod-profit-calculator",
+    name: "Print-on-Demand Profit Calculator",
+    description:
+      "Find POD net profit and margin on Etsy, Shopify, or Amazon after base cost, shipping, fees, and optional ads or ROAS.",
+    category: "calculators",
+    icon: "👕",
+  },
+  {
+    slug: "amazon-fba-vs-fbm-calculator",
+    name: "Amazon FBA vs FBM Calculator",
+    description:
+      "Compare Amazon FBA and FBM net profit and ROI side by side from sale price, COGS, referral, fulfillment, storage, and shipping.",
+    category: "calculators",
+    icon: "⚖️",
   },
   {
     slug: "video-to-mp3",

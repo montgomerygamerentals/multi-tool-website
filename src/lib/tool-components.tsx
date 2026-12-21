@@ -97,6 +97,11 @@ import PrintableCalendar from "@/components/tools/PrintableCalendar";
 import RatioProportionCalculator from "@/components/tools/RatioProportionCalculator";
 import ScientificCalculator from "@/components/tools/ScientificCalculator";
 import SellerFeeCalculator from "@/components/tools/SellerFeeCalculator";
+import EtsyDigitalDownloadFeeCalculator from "@/components/tools/EtsyDigitalDownloadFeeCalculator";
+import PrintCostCalculator from "@/components/tools/PrintCostCalculator";
+import PodProfitCalculator from "@/components/tools/PodProfitCalculator";
+import AmazonFbaVsFbmCalculator from "@/components/tools/AmazonFbaVsFbmCalculator";
+import HeicToJpgUnder1Mb from "@/components/tools/HeicToJpgUnder1Mb";
 import SignatureGenerator from "@/components/tools/SignatureGenerator";
 import SlopeCalculator from "@/components/tools/SlopeCalculator";
 import TdeeCalculator from "@/components/tools/TdeeCalculator";
@@ -357,6 +362,7 @@ export const toolComponents: Record<string, ComponentType> = {
       heicSource
     />
   ),
+  "heic-to-jpg-under-1mb": HeicToJpgUnder1Mb,
   "heic-to-png": () => (
     <FormatConverter
       defaultOutputFormat="image/png"
@@ -446,6 +452,10 @@ export const toolComponents: Record<string, ComponentType> = {
   ),
   "ebay-fee-calculator": () => <SellerFeeCalculator marketplace="ebay" />,
   "paypal-fee-calculator": () => <SellerFeeCalculator marketplace="paypal" />,
+  "etsy-digital-download-fee-calculator": EtsyDigitalDownloadFeeCalculator,
+  "3d-print-cost-calculator": PrintCostCalculator,
+  "pod-profit-calculator": PodProfitCalculator,
+  "amazon-fba-vs-fbm-calculator": AmazonFbaVsFbmCalculator,
   "video-to-mp3": VideoToMp3,
   "mp4-to-mp3": VideoToMp3,
   "video-compressor": VideoCompressor,

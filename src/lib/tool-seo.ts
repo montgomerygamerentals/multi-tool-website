@@ -961,6 +961,31 @@ const seo: Record<string, ToolSeo> = {
     description:
       "Guess a 5-letter word in six tries. Green is correct place, yellow is wrong place. Independent practice — not the NYT daily.",
   },
+  "heic-to-jpg-under-1mb": {
+    title: "HEIC to JPG Under 1MB — Compress for Upload Caps",
+    description:
+      "Convert iPhone HEIC to JPEG and hit 1 MB, 500 KB, or 200 KB upload limits. Quality search and scale-down run in your browser.",
+  },
+  "etsy-digital-download-fee-calculator": {
+    title: "Etsy Digital Download Fee & Profit Calculator",
+    description:
+      "Price Etsy digital downloads with $0 shipping. See listing, 6.5% transaction, processing, Offsite Ads, net profit, and the list price for a target margin.",
+  },
+  "3d-print-cost-calculator": {
+    title: "3D Print Cost & Profit Calculator",
+    description:
+      "Estimate filament, electricity, failure-adjusted cost, suggested sale price, and profit for a 3D printed part sold on Etsy or elsewhere.",
+  },
+  "pod-profit-calculator": {
+    title: "Print-on-Demand Profit Margin Calculator",
+    description:
+      "Calculate POD profit on Etsy, Shopify, or Amazon from base cost, shipping, fees, and ads. See margin and break-even ROAS per unit.",
+  },
+  "amazon-fba-vs-fbm-calculator": {
+    title: "Amazon FBA vs FBM Profit Comparison",
+    description:
+      "Compare Amazon FBA vs merchant-fulfilled (FBM) net profit and ROI. Enter sale price, COGS, referral, fulfillment, storage, shipping, and pick-pack.",
+  },
 };
 
 export function getToolSeo(tool: Tool): ToolSeo {
@@ -971,3 +996,4 @@ export function getToolSeo(tool: Tool): ToolSeo {
     }
   );
 }
+

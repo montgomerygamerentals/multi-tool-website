@@ -86,7 +86,7 @@ export const calendarQualityGuides: Record<string, ToolGuide> = {
     ],
     privacy: PRIVACY,
     howItWorks:
-      "The page mounts Printable Calendar with year={2026}, hiding year/month selectors. Day cells still come from the same local-date math as the flexible maker.",
+      "This URL pins the year to 2026 and hides the year/month dropdowns. Day cells still come from the same local-date math as the flexible maker.",
     sections: [
       {
         heading: "Notable 2026 US observances (write-in)",
@@ -188,7 +188,7 @@ export const calendarQualityGuides: Record<string, ToolGuide> = {
     ],
     privacy: PRIVACY,
     howItWorks:
-      "Renders PrintableCalendar with year={2027} month={1}. No holiday auto-markup — use the list below when labeling cells.",
+      "January and 2027 are fixed on this URL. Holidays are not auto-highlighted — use the write-in list above the grid when labeling cells.",
     sections: [
       {
         heading: "January 2027 dates to mark",
@@ -239,7 +239,7 @@ export const calendarQualityGuides: Record<string, ToolGuide> = {
     ],
     privacy: PRIVACY,
     howItWorks:
-      "month={2} year={2027} feeds the shared grid. February length comes from the Date API (28 days).",
+      "February 2027 is locked on this page. February length comes from the browser Date API (28 days in non-leap 2027).",
     sections: [
       {
         heading: "February 2027 observances",
@@ -289,7 +289,7 @@ export const calendarQualityGuides: Record<string, ToolGuide> = {
     ],
     privacy: PRIVACY,
     howItWorks:
-      "Fixed month={3} year={2027}. DST is documented in this guide only — the grid shows civil dates, not clock changes.",
+      "March 2027 is locked on this page. DST is documented in this guide only — the grid shows civil dates, not clock changes.",
     sections: [
       {
         heading: "March 2027 callouts",
@@ -339,7 +339,7 @@ export const calendarQualityGuides: Record<string, ToolGuide> = {
     ],
     privacy: PRIVACY,
     howItWorks:
-      "Uses PrintableCalendar year={2027} month={4}. Content differentiation lives in this guide’s observances and use cases.",
+      "This page locks the shared calendar grid to April 2027 so the weekday of the 1st and the 30-day length stay correct. Observances and tax-week tips live in this guide and the write-in list above the grid — they are not auto-highlighted on day cells.",
     sections: [
       {
         heading: "April 2027 observances & planning anchors",

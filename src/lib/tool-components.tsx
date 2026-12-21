@@ -379,16 +379,50 @@ export const toolComponents: Record<string, ComponentType> = {
   "printable-calendar-2026": () => <PrintableCalendar year={2026} />,
   "printable-calendar-2027": () => <PrintableCalendar year={2027} />,
   "printable-calendar-january-2027": () => (
-    <PrintableCalendar year={2027} month={1} />
+    <PrintableCalendar
+      year={2027}
+      month={1}
+      monthNotes={[
+        "Fri Jan 1 — New Year’s Day",
+        "Mon Jan 18 — Martin Luther King Jr. Day (US)",
+        "Use empty cells for resolution / habit checkboxes",
+      ]}
+    />
   ),
   "printable-calendar-february-2027": () => (
-    <PrintableCalendar year={2027} month={2} />
+    <PrintableCalendar
+      year={2027}
+      month={2}
+      monthNotes={[
+        "Non-leap February — 28 days only",
+        "Sun Feb 14 — Valentine’s Day",
+        "Mon Feb 15 — Presidents’ Day (US)",
+      ]}
+    />
   ),
   "printable-calendar-march-2027": () => (
-    <PrintableCalendar year={2027} month={3} />
+    <PrintableCalendar
+      year={2027}
+      month={3}
+      monthNotes={[
+        "Mon Mar 1 — month starts Monday",
+        "Sun Mar 14 — US daylight saving time begins (most states)",
+        "Wed Mar 17 — St. Patrick’s Day",
+        "Around Sat Mar 20 — March equinox (timezone-dependent)",
+      ]}
+    />
   ),
   "printable-calendar-april-2027": () => (
-    <PrintableCalendar year={2027} month={4} />
+    <PrintableCalendar
+      year={2027}
+      month={4}
+      monthNotes={[
+        "Thu Apr 1 — month starts Thursday (30 days)",
+        "Verify IRS tax deadline for 2027 (often around Apr 15)",
+        "Thu Apr 22 — Earth Day",
+        "Highlight a “documents week” before the tax deadline after printing",
+      ]}
+    />
   ),
   "image-to-text": ImageToText,
   "tdee-calculator": TdeeCalculator,

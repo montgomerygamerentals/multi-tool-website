@@ -112,7 +112,16 @@ export const relatedToolSlugs: Record<string, string[]> = {
   "printable-calendar-2027": ["printable-calendar-2026", "printable-calendar-january-2027", "days-between-dates"],
   "printable-calendar-january-2027": ["printable-calendar-february-2027", "printable-calendar-2027", "printable-calendar"],
   "printable-calendar-february-2027": ["printable-calendar-march-2027", "printable-calendar-january-2027", "printable-calendar-2027"],
-  "printable-calendar-march-2027": ["printable-calendar-february-2027", "printable-calendar-2027", "printable-calendar"],
+  "printable-calendar-march-2027": [
+    "printable-calendar-april-2027",
+    "printable-calendar-february-2027",
+    "printable-calendar-2027",
+  ],
+  "printable-calendar-april-2027": [
+    "printable-calendar-march-2027",
+    "printable-calendar-2027",
+    "printable-calendar",
+  ],
   "image-to-text": ["pdf-tools", "image-converter", "text-to-speech"],
   "tdee-calculator": ["bmr-calculator", "macro-calculator", "bmi-calculator"],
   "bmr-calculator": ["tdee-calculator", "macro-calculator", "bmi-calculator"],

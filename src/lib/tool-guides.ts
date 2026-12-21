@@ -1,4 +1,6 @@
 import type { ToolGuide } from "./tool-guide-types";
+import { calculatorQualityGuides } from "./calculator-quality-guides";
+import { calendarQualityGuides } from "./calendar-quality-guides";
 import { priorityToolGuides } from "./priority-tool-guides";
 import { toolExamples } from "./tool-examples";
 
@@ -15,7 +17,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       "Drawing from a hat feels opaque; a wheel makes random selection obvious and fun. You can rebalance segment sizes, remove winners, and spin again without spreadsheets or paid apps.",
     howToUse: [
       "Enter each option on its own line or use the add-field controls.",
-      "Adjust colors or segment weights if the tool supports weighted slices.",
+      "Names are equal slices — edit the list, optionally shuffle order, then click Spin.",
       "Click Spin and wait for the animation to stop on one segment.",
       "Optional: remove the winner and spin again for the next pick.",
     ],
@@ -36,7 +38,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       {
         question: "Can I save my wheel list?",
         answer:
-          "Lists typically persist only for the current session in the browser unless the tool offers export or local save — check the on-page controls.",
+          "The wheel list lives in this browser tab for the session. Copy names elsewhere if you need them later — there is no account sync.",
       },
       {
         question: "How is this different from a name picker?",
@@ -74,7 +76,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       {
         question: "Are business days supported?",
         answer:
-          "This tool counts all calendar days unless a separate business-day mode is shown on the page. For weekdays-only math, use a business-day calculator if available.",
+          "No. This tool counts all calendar days, including weekends and holidays.",
       },
       {
         question: "How is this related to days between two dates?",
@@ -91,7 +93,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       "Margin and markup are easy to confuse; mixing them leads to underpricing. A single calculator keeps formulas consistent when you negotiate costs or set retail prices.",
     howToUse: [
       "Identify what you know: for example revenue and cost, or price and target margin.",
-      "Enter values in the matching fields and select margin vs markup if prompted.",
+      "Enter values in the matching fields for revenue, cost, margin, or markup.",
       "Read profit in dollars and margin or markup as a percentage.",
       "Adjust inputs to model a price change or supplier cost increase.",
     ],
@@ -455,7 +457,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Enter coordinates for two distinct points.",
       "Calculate slope m = rise over run.",
-      "Read the line equation if the tool provides it.",
+      "Read the slope result and any line equation shown on the page.",
       "Note undefined slope when the line is vertical (x₁ = x₂).",
     ],
     useCases: [
@@ -534,7 +536,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       "Rectangles are the building block for rooms, screens, and fields. Area feeds into paint, flooring, and tile quantity estimates.",
     howToUse: [
       "Measure or enter the longer side (length) and shorter side (width).",
-      "For a square, enter the same value twice or use side-only mode if available.",
+      "For a square, enter the same value for length and width.",
       "Read area in square units.",
       "Combine with trapezoid or triangle tools for L-shaped lots by splitting shapes.",
     ],
@@ -966,7 +968,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Repeated division by 2 is error-prone on long exams. Programmers need binary for masks and low-level constants.",
     howToUse: [
-      "Enter a non-negative decimal integer (signed mode if available).",
+      "Enter a non-negative decimal integer.",
       "Read the binary output.",
       "Pad to 8/16/32 bits if the UI offers width options.",
     ],
@@ -1004,7 +1006,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Hex compresses long binary strings for memory addresses and color codes. Nibble alignment prevents off-by-one hex digits.",
     howToUse: [
-      "Paste a binary string; pad left with zeros to a multiple of 4 if prompted.",
+      "Paste a binary string; pad with leading zeros to a multiple of 4 bits when needed for nibble alignment.",
       "Read hex output, often with 0x prefix option.",
       "Use hex-to-binary to reverse.",
     ],
@@ -1227,7 +1229,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       "Encoding lessons and steganography demos start with character-to-bits. Seeing bytes clarifies why multi-byte emoji differ from ASCII letters.",
     howToUse: [
       "Type or paste text.",
-      "Choose encoding if prompted (ASCII vs UTF-8).",
+      "Use plain text; the converter treats input as UTF-8 text.",
       "Copy the binary output in grouped bytes.",
       "Decode with binary-to-text to verify lossless ASCII.",
     ],
@@ -1807,7 +1809,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       "Manual anagram solving exhausts time on long letter sets. A local dictionary scan lists candidates you can verify against puzzle constraints.",
     howToUse: [
       "Enter scrambled letters without spaces (use ? for blank tiles if supported).",
-      "Set minimum word length or pattern filters if available.",
+      "Set minimum word length when you want to filter short results.",
       "Browse sorted results from longest to shortest.",
       "Pick the word that fits crossing letters in your puzzle.",
     ],
@@ -1961,7 +1963,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       {
         question: "Can I lock part of the name?",
         answer:
-          "Use keywords to anchor one word while randomizing the rest if the tool supports fixed tokens.",
+          "Include a keyword in the prompt fields to bias generated names toward that word.",
       },
       {
         question: "Does it suggest album titles?",
@@ -2208,7 +2210,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       {
         question: "Can I exclude letters?",
         answer:
-          "Use advanced filters if available to avoid initials matching unwanted words.",
+          "Regenerate and skip names whose initials spell unwanted words.",
       },
       {
         question: "Is medical advice implied?",
@@ -2437,7 +2439,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       "Paste well-formed XML including the root element.",
       "Review JSON for attribute naming (@attributes keys common).",
       "Copy output into Postman or your app.",
-      "Adjust options for array wrapping of repeated tags if available.",
+      "Review how repeated XML tags became JSON arrays before pasting into your app.",
     ],
     useCases: [
       "Inspect RSS items as JSON for a news ticker.",
@@ -2687,7 +2689,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Drag or select the source image file supported by this converter.",
       "Adjust quality, size, or background options shown for the target format.",
-      "Preview the output if the tool provides a side-by-side view.",
+      "Choose quality when the format supports it, then convert and download the file from your browser.",
       "Download the converted file — it saves from browser memory, not a server.",
     ],
     useCases: [
@@ -2729,7 +2731,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Drag or select the source image file supported by this converter.",
       "Adjust quality, size, or background options shown for the target format.",
-      "Preview the output if the tool provides a side-by-side view.",
+      "Choose quality when the format supports it, then convert and download the file from your browser.",
       "Download the converted file — it saves from browser memory, not a server.",
     ],
     useCases: [
@@ -2771,7 +2773,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Drag or select the source image file supported by this converter.",
       "Adjust quality, size, or background options shown for the target format.",
-      "Preview the output if the tool provides a side-by-side view.",
+      "Choose quality when the format supports it, then convert and download the file from your browser.",
       "Download the converted file — it saves from browser memory, not a server.",
     ],
     useCases: [
@@ -2813,7 +2815,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Drag or select the source image file supported by this converter.",
       "Adjust quality, size, or background options shown for the target format.",
-      "Preview the output if the tool provides a side-by-side view.",
+      "Choose quality when the format supports it, then convert and download the file from your browser.",
       "Download the converted file — it saves from browser memory, not a server.",
     ],
     useCases: [
@@ -2855,7 +2857,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Drag or select the source image file supported by this converter.",
       "Adjust quality, size, or background options shown for the target format.",
-      "Preview the output if the tool provides a side-by-side view.",
+      "Choose quality when the format supports it, then convert and download the file from your browser.",
       "Download the converted file — it saves from browser memory, not a server.",
     ],
     useCases: [
@@ -2897,7 +2899,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Drag or select the source image file supported by this converter.",
       "Adjust quality, size, or background options shown for the target format.",
-      "Preview the output if the tool provides a side-by-side view.",
+      "Choose quality when the format supports it, then convert and download the file from your browser.",
       "Download the converted file — it saves from browser memory, not a server.",
     ],
     useCases: [
@@ -2939,7 +2941,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Drag or select the source image file supported by this converter.",
       "Adjust quality, size, or background options shown for the target format.",
-      "Preview the output if the tool provides a side-by-side view.",
+      "Choose quality when the format supports it, then convert and download the file from your browser.",
       "Download the converted file — it saves from browser memory, not a server.",
     ],
     useCases: [
@@ -2981,7 +2983,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Drag or select the source image file supported by this converter.",
       "Adjust quality, size, or background options shown for the target format.",
-      "Preview the output if the tool provides a side-by-side view.",
+      "Choose quality when the format supports it, then convert and download the file from your browser.",
       "Download the converted file — it saves from browser memory, not a server.",
     ],
     useCases: [
@@ -3023,7 +3025,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Drag or select the source image file supported by this converter.",
       "Adjust quality, size, or background options shown for the target format.",
-      "Preview the output if the tool provides a side-by-side view.",
+      "Choose quality when the format supports it, then convert and download the file from your browser.",
       "Download the converted file — it saves from browser memory, not a server.",
     ],
     useCases: [
@@ -3426,8 +3428,8 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Physical calendars still anchor family logistics and shop floor planning when digital notifications get ignored.",
     howToUse: [
-      "Select month, year, or layout preset shown on the page.",
-      "Toggle holidays or notes sections if available.",
+      "Pick the year and month from the dropdowns when they are shown (fixed month pages skip this step).",
+      "Confirm the month title and weekday headers look correct on the grid.",
       "Preview the grid for correct weekday alignment.",
       "Print from the browser dialog or save as PDF.",
     ],
@@ -3466,8 +3468,8 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Year-specific files save setup time — no manual date math for January 1 landing on Thursday 2026.",
     howToUse: [
-      "Select month, year, or layout preset shown on the page.",
-      "Toggle holidays or notes sections if available.",
+      "Pick the year and month from the dropdowns when they are shown (fixed month pages skip this step).",
+      "Confirm the month title and weekday headers look correct on the grid.",
       "Preview the grid for correct weekday alignment.",
       "Print from the browser dialog or save as PDF.",
     ],
@@ -3506,8 +3508,8 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Long-range planning for fiscal 2027 and school years benefits from a trustworthy pre-built grid.",
     howToUse: [
-      "Select month, year, or layout preset shown on the page.",
-      "Toggle holidays or notes sections if available.",
+      "Pick the year and month from the dropdowns when they are shown (fixed month pages skip this step).",
+      "Confirm the month title and weekday headers look correct on the grid.",
       "Preview the grid for correct weekday alignment.",
       "Print from the browser dialog or save as PDF.",
     ],
@@ -3546,8 +3548,8 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Single-month prints fit planners and bullet journals better than shrinking a full year onto one page.",
     howToUse: [
-      "Select month, year, or layout preset shown on the page.",
-      "Toggle holidays or notes sections if available.",
+      "Pick the year and month from the dropdowns when they are shown (fixed month pages skip this step).",
+      "Confirm the month title and weekday headers look correct on the grid.",
       "Preview the grid for correct weekday alignment.",
       "Print from the browser dialog or save as PDF.",
     ],
@@ -3586,8 +3588,8 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Short months need layouts that do not waste paper; dedicated February pages omit blank leap day rows.",
     howToUse: [
-      "Select month, year, or layout preset shown on the page.",
-      "Toggle holidays or notes sections if available.",
+      "Pick the year and month from the dropdowns when they are shown (fixed month pages skip this step).",
+      "Confirm the month title and weekday headers look correct on the grid.",
       "Preview the grid for correct weekday alignment.",
       "Print from the browser dialog or save as PDF.",
     ],
@@ -3626,8 +3628,8 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Spring scheduling bursts with sports and school events; a dedicated March page keeps March madness visible.",
     howToUse: [
-      "Select month, year, or layout preset shown on the page.",
-      "Toggle holidays or notes sections if available.",
+      "Pick the year and month from the dropdowns when they are shown (fixed month pages skip this step).",
+      "Confirm the month title and weekday headers look correct on the grid.",
       "Preview the grid for correct weekday alignment.",
       "Print from the browser dialog or save as PDF.",
     ],
@@ -3707,10 +3709,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Calorie targets for fat loss or muscle gain need TDEE, not guesswork from generic 2000-calorie labels.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Set a 300-calorie deficit for sustainable weight loss.",
@@ -3751,10 +3753,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Knowing BMR separates baseline metabolism from exercise calories when interpreting smart scale trends.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Explain why taller friends eat more at maintenance.",
@@ -3795,10 +3797,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Hitting protein grams preserves muscle in a cut; macro splits make meal prep measurable.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "High-protein cut at 40/30/30 macros.",
@@ -3839,10 +3841,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Early dating ultrasounds refine dates, but LMP math gives a starting point for prenatal scheduling.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Plan maternity leave start windows.",
@@ -3883,10 +3885,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Ordering one extra yard is expensive; short pours fail structurally. Measure twice, calculate once.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Backyard patio 12×16 ft at 4 in thick.",
@@ -3927,10 +3929,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Flooring quotes, paint estimates, and rental listings all reference square footage — errors cost money.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Sum living room and hallway for laminate order.",
@@ -3971,10 +3973,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Roofers and DIYers speak in pitch language; degrees help with safety harness and material slope limits.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Check if metal roofing minimum pitch is met.",
@@ -4015,10 +4017,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Home stores sell lumber in standard lengths; planning reduces cuts and mid-build lumber runs.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "12×20 ft ground-level deck board count.",
@@ -4059,10 +4061,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Bulk mulch is sold by the yard; guessing leads to thin coverage or expensive extra deliveries.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Refresh 3-inch depth on a 40×6 ft shrub bed.",
@@ -4103,10 +4105,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Running out mid-room delays projects; buying extra gallons wastes money on custom colors.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Two-coat refresh of a 12×14 bedroom.",
@@ -4147,10 +4149,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Tile lots vary in dye lot; ordering enough upfront avoids mismatched patch jobs.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Subway backsplash 8 ft wide × 18 in tall.",
@@ -4191,10 +4193,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Material lists prevent halfway installs when lumber sales close early.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "6 ft privacy fence around 120 ft perimeter.",
@@ -4235,10 +4237,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Job offer letters show gross salary; take-home determines rent and loan affordability.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Compare biweekly vs semi-monthly net deposits.",
@@ -4279,10 +4281,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Handmade pricing must cover fees plus materials; underestimating Etsy cuts erodes margin.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Price a $38 mug to keep 30% margin after fees.",
@@ -4323,10 +4325,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "FBA fees change with dimensions; skinny profit SKUs become losers after fulfillment surcharges.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Compare small standard vs large standard tier.",
@@ -4367,10 +4369,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Collectibles sellers stack promotions; fee math clarifies whether auction vs Buy It Now wins.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Net from a $250 vintage camera with 12% FVF.",
@@ -4411,10 +4413,10 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Freelancers quoting fixed project fees need to gross-up so PayPal fees do not eat intended income.",
     howToUse: [
-      "Enter measurements or body stats in the units shown (toggle ft/in vs metric if available).",
-      "Select presets such as activity level, fee tier, or coat count.",
-      "Submit or live-update to refresh results.",
-      "Write down outputs with a margin buffer for waste, taxes, or medical variance.",
+      "Enter the numeric inputs in the units labeled on the form.",
+      "Adjust any dropdowns or extra numeric fields shown for this calculator.",
+      "Results update as you change inputs — read the primary output and steps list.",
+      "Review the calculated result and any step-by-step breakdown before you act on it.",
     ],
     useCases: [
       "Invoice $1000 so net after 2.9% + fixed meets goal.",
@@ -4873,7 +4875,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       `Upload one or more images by dragging them in or choosing files.`,
       `Select the output format (PNG, JPEG, or WebP).`,
-      `Adjust quality if available, then convert.`,
+      `Set JPEG/WebP quality when those formats are selected, then convert.`,
       `Download the converted file(s).`,
     ],
     useCases: [
@@ -5150,7 +5152,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse: `JPEG usually produces smaller photo files and is required by many upload forms. Converting PNG to JPG in the browser is the fastest way to meet those constraints without cloud uploads.`,
     howToUse: [
       `Upload a PNG image.`,
-      `Convert to JPEG (adjust quality if available).`,
+      `Convert to JPEG and adjust quality on the slider.`,
       `Download the JPG file.`,
     ],
     useCases: [
@@ -7289,7 +7291,11 @@ export const toolGuides: Record<string, ToolGuide> = {
 };
 
 export function getToolGuide(slug: string): ToolGuide | undefined {
-  const guide = priorityToolGuides[slug] ?? toolGuides[slug];
+  const guide =
+    priorityToolGuides[slug] ??
+    calculatorQualityGuides[slug] ??
+    calendarQualityGuides[slug] ??
+    toolGuides[slug];
   if (!guide) return undefined;
   return {
     ...guide,

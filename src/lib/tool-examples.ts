@@ -511,38 +511,44 @@ export const toolExamples: Record<string, ToolExample[]> = {
   ],
   "printable-calendar": [
     {
-      title: "Letter-size print",
-      body: "Open print dialog, disable headers/footers, scale 100% — one month per page for binder holes.",
+      title: "Fridge month",
+      body: "Pick the current month, print Letter portrait, tape at eye level — kids mark soccer days in the empty cells.",
     },
   ],
   "printable-calendar-2026": [
     {
-      title: "Letter-size print",
-      body: "Open print dialog, disable headers/footers, scale 100% — one month per page for binder holes.",
+      title: "2026 binder set",
+      body: "Print each 2026 month after writing federal holidays from the guide; punch holes for a 12-page annual binder.",
     },
   ],
   "printable-calendar-2027": [
     {
-      title: "Letter-size print",
-      body: "Open print dialog, disable headers/footers, scale 100% — one month per page for binder holes.",
+      title: "Fiscal wall",
+      body: "Bookmark the 2027 hub, print quarter-start months (Jan/Apr/Jul/Oct) first for budget reviews.",
     },
   ],
   "printable-calendar-january-2027": [
     {
-      title: "Letter-size print",
-      body: "Open print dialog, disable headers/footers, scale 100% — one month per page for binder holes.",
+      title: "Habit grid",
+      body: "January 2027 starts Friday — pencil a checkbox under each day number for a 31-day streak.",
     },
   ],
   "printable-calendar-february-2027": [
     {
-      title: "Letter-size print",
-      body: "Open print dialog, disable headers/footers, scale 100% — one month per page for binder holes.",
+      title: "Valentine venue",
+      body: "Circle Feb 14 and the Presidents’ Day weekend; 28-day grid means no false leap-day row.",
     },
   ],
   "printable-calendar-march-2027": [
     {
-      title: "Letter-size print",
-      body: "Open print dialog, disable headers/footers, scale 100% — one month per page for binder holes.",
+      title: "DST practice week",
+      body: "Highlight Sun Mar 14 so evening practices are not booked against the lost hour.",
+    },
+  ],
+  "printable-calendar-april-2027": [
+    {
+      title: "Tax documents week",
+      body: "Shade Apr 10–16 lightly, confirm the IRS deadline for 2027, then use remaining cells for Earth Day projects.",
     },
   ],
   "image-to-text": [

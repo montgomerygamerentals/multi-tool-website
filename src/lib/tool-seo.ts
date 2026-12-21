@@ -429,32 +429,37 @@ const seo: Record<string, ToolSeo> = {
   "printable-calendar": {
     title: "Printable Calendar Maker",
     description:
-      "Build a monthly calendar you can print at home or at a shop. Choose layout and notes area — generated in your browser.",
+      "Build a Sunday–Saturday month grid for 2025–2028 and print or save as PDF in your browser. No upload, no account.",
   },
   "printable-calendar-2026": {
     title: "Printable Calendar 2026",
     description:
-      "Download and print a full 2026 calendar with US holidays optional. Landscape or portrait layouts for planners and fridge boards.",
+      "Print 2026 month pages with correct weekday alignment. Year-locked grid for binders — write in US holidays from the guide.",
   },
   "printable-calendar-2027": {
     title: "Printable Calendar 2027",
     description:
-      "Print a 2027 year-at-a-glance or monthly calendar set. Plan vacations and fiscal dates without signing up for templates.",
+      "Print 2027 monthly calendars with Friday, January 1 start-of-year context. Bookmark for fiscal and school planning.",
   },
   "printable-calendar-january-2027": {
     title: "January 2027 Printable Calendar",
     description:
-      "Print January 2027 with weekday grid and notes column. Start the new year with a desk calendar PDF from your browser.",
+      "Print January 2027 (starts Friday the 1st). New Year goals grid with MLK Day callouts — browser print, no signup.",
   },
   "printable-calendar-february-2027": {
     title: "February 2027 Printable Calendar",
     description:
-      "February 2027 calendar page for planners and bullet journals. Includes correct 28-day layout for non-leap February 2027.",
+      "Print February 2027’s 28-day non-leap grid (starts Tuesday). Valentine’s and Presidents’ Day write-in notes included in the guide.",
   },
   "printable-calendar-march-2027": {
     title: "March 2027 Printable Calendar",
     description:
-      "March 2027 monthly calendar ready to print. Track spring events, taxes, and school breaks on one page.",
+      "Print March 2027 (starts Monday). DST spring-forward on March 14 called out for sports and family scheduling.",
+  },
+  "printable-calendar-april-2027": {
+    title: "April 2027 Printable Calendar",
+    description:
+      "Print April 2027 (starts Thursday, 30 days). Tax-week and Earth Day planning notes — unique month page, not a thin duplicate.",
   },
   "image-to-text": {
     title: "Image to Text OCR",
@@ -509,7 +514,7 @@ const seo: Record<string, ToolSeo> = {
   "paint-calculator": {
     title: "Paint Coverage Calculator",
     description:
-      "Estimate gallons needed from wall square footage and coats. Account for doors and windows if the tool provides deductions.",
+      "Estimate gallons from total wall length, height, and coats at ~350 ft² per gallon. Openings are not auto-deducted — subtract large doors/windows yourself for a tighter buy.",
   },
   "tile-calculator": {
     title: "Tile Calculator — Floor & Wall",

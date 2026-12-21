@@ -256,7 +256,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Students often guess required finals incorrectly by ignoring weight. This calculator applies the standard weighted-average formula so you know if a target is still reachable.",
     howToUse: [
-      "Enter your current course grade as a percentage (or components if the tool splits them).",
+      "Enter your current course grade as a percentage.",
       "Enter the final exam weight as a percent of the total grade.",
       "Set your desired overall grade.",
       "Read the required final exam score; impossible targets may show above 100%.",
@@ -321,7 +321,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       {
         question: "Can I enter letter grades?",
         answer:
-          "Convert letters to midpoints (e.g. B = 85%) unless the tool maps letters for you.",
+          "Convert letter grades to midpoints yourself (e.g. B = 85%) before entering percentages.",
       },
       {
         question: "How is this different from GPA?",
@@ -339,7 +339,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     howToUse: [
       "Enter the number correct (or points earned).",
       "Enter the total questions (or max points).",
-      "Read the percentage and any letter mapping if shown.",
+      "Read the percentage result (and letter grade when the page shows one).",
       "Use weighted or final grade tools for course-wide impact.",
     ],
     useCases: [
@@ -396,7 +396,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       {
         question: "Do plus/minus grades count?",
         answer:
-          "Only if the tool’s scale includes them (e.g. B+ = 3.3). Match your school’s registrar table.",
+          "Only if your school’s scale includes them (e.g. B+ = 3.3). Match the registrar table.",
       },
       {
         question: "Are pass/fail courses included?",
@@ -496,7 +496,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse:
       "Circle area appears in landscaping, pizza sizing, and pipe cross-sections. Diameter-to-radius mistakes are common without a dedicated step.",
     howToUse: [
-      "Enter radius, or diameter if the tool accepts either.",
+      "Enter the radius (half the diameter).",
       "If using diameter, the tool halves it before applying πr².",
       "Read area in square units (e.g. ft², m²).",
       "Compare with other shape area tools for composite figures.",
@@ -697,7 +697,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       "Cans, silos, and pipes are cylinders. Volume drives fill levels and shipping fluid weights.",
     howToUse: [
       "Enter circular base radius and cylinder height.",
-      "Use diameter mode if offered, converting to radius internally.",
+      "If you only know diameter, enter radius = diameter ÷ 2.",
       "Read cubic volume.",
       "Link to cone volume (one-third of same base and height) for comparisons.",
     ],
@@ -910,7 +910,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       {
         question: "Fractions supported?",
         answer:
-          "Most integer converters ignore fractional parts; use a floating converter if offered elsewhere.",
+          "This integer converter ignores fractional parts; convert floats separately before pasting.",
       },
       {
         question: "Negative numbers?",
@@ -1330,7 +1330,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       {
         question: "Decimal hours vs hh:mm?",
         answer:
-          "Payroll often uses decimals (7.5 = 7:30); toggle display if offered.",
+          "Payroll often uses decimals (7.5 = 7:30); match the format your timesheet expects.",
       },
       {
         question: "Overtime rules?",
@@ -1493,7 +1493,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       {
         question: "Why do some letters look normal?",
         answer:
-          "Only characters with defined bold code points transform. Symbols and many accented letters may stay unchanged unless the tool maps them.",
+          "Only characters with defined bold Unicode code points transform. Symbols and many accented letters may stay unchanged.",
       },
       {
         question: "Is this the same as **Markdown** bold?",
@@ -1625,7 +1625,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       {
         question: "Do numbers become small caps?",
         answer:
-          "Digits may stay full size unless the tool maps numeric small caps — check preview.",
+          "Digits may stay full size when no small-cap digit mapping exists — check the preview.",
       },
       {
         question: "Can I use this in PDF forms?",
@@ -1981,7 +1981,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       "Great podcasts need searchable, pronounceable titles. Generator sparks reduce anchoring on the first idea you thought of.",
     howToUse: [
       "Describe your niche in a few keywords.",
-      "Select tone: serious, humorous, or minimalist if offered.",
+      "Pick a style or regenerate until the name fits the tone you want.",
       "Generate lists and star favorites locally on paper.",
       "Say names aloud to catch awkward abbreviations.",
     ],
@@ -2199,7 +2199,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     ],
     supportedFormats: [
       "Given name strings",
-      "Optional meaning blurbs if shown",
+      "Name list output for browsing and copy",
     ],
     privacy: PRIVACY,
     faqs: [
@@ -6046,7 +6046,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     faqs: [
       {
         question: `Are both dates included?`,
-        answer: `Most day-count tools report the difference between dates; check the result label for inclusive vs exclusive counting if shown.`,
+        answer: `Most day-count tools report the difference between dates; check the result label for inclusive vs exclusive counting.`,
       },
       {
         question: `Can I count business days only?`,
@@ -6498,7 +6498,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     whyUse: `Job offers mix annual and hourly framing. Converting between salary, hourly, and common pay periods clarifies apples-to-apples comparisons.`,
     howToUse: [
       `Enter salary or hourly rate.`,
-      `Confirm hours-per-week assumptions if shown.`,
+      `Confirm the hours-per-week assumption used in the conversion.`,
       `Review equivalent pay across common periods.`,
     ],
     useCases: [

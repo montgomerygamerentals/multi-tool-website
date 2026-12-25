@@ -32,6 +32,7 @@ export const featuredToolSlugsByCategory: Record<ToolCategory, string[]> = {
   ],
   randomizers: [
     "random-number-generator",
+    "bingo-number-generator",
     "team-splitter",
     "name-picker",
     "list-shuffler",

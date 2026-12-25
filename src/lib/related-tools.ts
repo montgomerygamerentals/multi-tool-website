@@ -4,7 +4,12 @@
  * Falls back to same-category tools when a slug has no curated list.
  */
 export const relatedToolSlugs: Record<string, string[]> = {
-  "spin-the-wheel": ["name-picker", "random-number-generator", "coin-flip"],
+  "spin-the-wheel": [
+    "name-picker",
+    "random-number-generator",
+    "bingo-number-generator",
+    "coin-flip",
+  ],
   "days-from-today": ["days-between-dates", "age-calculator", "date-calculator"],
   "profit-margin-calculator": [
     "pod-profit-calculator",
@@ -297,20 +302,28 @@ export const relatedToolSlugs: Record<string, string[]> = {
     "income-tax-estimator",
   ],
   "random-number-generator": [
+    "bingo-number-generator",
     "name-picker",
     "list-shuffler",
     "team-splitter",
     "dice-roller",
     "coin-flip",
-    "yes-no-picker",
+  ],
+  "bingo-number-generator": [
+    "random-number-generator",
+    "dice-roller",
+    "name-picker",
+    "list-shuffler",
+    "team-splitter",
+    "coin-flip",
   ],
   "team-splitter": [
     "name-picker",
     "list-shuffler",
     "random-number-generator",
+    "bingo-number-generator",
     "dice-roller",
     "coin-flip",
-    "yes-no-picker",
   ],
   "emergency-fund-calculator": [
     "budget-calculator",

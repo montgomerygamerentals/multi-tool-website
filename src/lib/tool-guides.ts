@@ -7122,6 +7122,47 @@ export const toolGuides: Record<string, ToolGuide> = {
       },
     ],
   },
+  "bingo-number-generator": {
+    whatItDoes: `Bingo Number Generator is a free online bingo caller for 75-ball US and 90-ball UK games. It draws unique numbers, shows a large color-coded current ball, tracks a live master board, and can auto-call with optional browser voice announcements.`,
+    whyUse: `Hosting bingo without a physical cage is awkward — spreadsheets repeat numbers, and phone apps hide the board. A browser caller keeps the draw fair, visible across the room, and private on the device you are already using for the party, classroom, or fundraiser.`,
+    howToUse: [
+      `Choose 75-ball (US) or 90-ball (UK) mode.`,
+      `Click Draw Number for a single unique call, or Start Auto-Call with a 3s–10s interval.`,
+      `Optional: enable Voice announcement if your browser supports the Web Speech API.`,
+      `Watch the master board and recent-calls strip; copy the called list anytime.`,
+      `Use Reset / New Game (with confirmation once numbers are out) to start fresh.`,
+    ],
+    useCases: [
+      `Call numbers for a family or church bingo night without a physical ball cage.`,
+      `Run classroom or youth-group bingo with a projected live board.`,
+      `Practice calling speed with auto-call intervals before a live event.`,
+      `Share a called-number list by copying it after the game.`,
+    ],
+    supportedFormats: [
+      `75-ball US bingo (B 1–15, I 16–30, N 31–45, G 46–60, O 61–75)`,
+      `90-ball UK bingo (numbers 1–90)`,
+      `On-screen master board, recent-call history, and copied plain-text call lists`,
+    ],
+    privacy: PRIVACY,
+    faqs: [
+      {
+        question: `Can the same number be called twice?`,
+        answer: `No. Each number is removed from the pool after it is drawn. When the pool is empty, the tool shows an “All numbers drawn” state until you reset.`,
+      },
+      {
+        question: `What is the difference between 75-ball and 90-ball?`,
+        answer: `75-ball US bingo uses letters B-I-N-G-O with 15 numbers each. 90-ball UK bingo uses numbers 1–90 with no letter columns. Switching modes starts a new game.`,
+      },
+      {
+        question: `Does voice announcement work everywhere?`,
+        answer: `Voice uses the browser Web Speech API. If speech synthesis is unavailable, the toggle is hidden and the caller still works silently.`,
+      },
+      {
+        question: `Is my game uploaded to a server?`,
+        answer: `No. Draws and history stay in your browser tab until you reset or leave the page.`,
+      },
+    ],
+  },
   "list-shuffler": {
     whatItDoes: `List Shuffler randomly reorders any list — playlists, agendas, bracket seeds, or chore rotations.`,
     whyUse: `Random order removes bias from agendas, playlists, and brackets. Shuffling locally keeps private lists off cloud “randomizer” sites, which matters when lines contain employee names, student emails, or unreleased track titles. A clean shuffle also beats dragging rows around in a spreadsheet when you only need a fair new sequence.`,

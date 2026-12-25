@@ -18,6 +18,7 @@ import CreditCardPayoffCalculator from "@/components/tools/CreditCardPayoffCalcu
 import CurrencyConverter from "@/components/tools/CurrencyConverter";
 import DaysBetweenDates from "@/components/tools/DaysBetweenDates";
 import DebtPayoffCalculator from "@/components/tools/DebtPayoffCalculator";
+import BingoNumberGenerator from "@/components/tools/BingoNumberGenerator";
 import DiceRoller from "@/components/tools/DiceRoller";
 import DiscountMarkupCalculator from "@/components/tools/DiscountMarkupCalculator";
 import DownPaymentCalculator from "@/components/tools/DownPaymentCalculator";
@@ -213,6 +214,7 @@ export const toolComponents: Record<string, ComponentType> = {
   "random-number-generator": RandomNumberGenerator,
   "coin-flip": CoinFlip,
   "dice-roller": DiceRoller,
+  "bingo-number-generator": BingoNumberGenerator,
   "list-shuffler": ListShuffler,
   "team-splitter": TeamSplitter,
   "yes-no-picker": YesNoPicker,

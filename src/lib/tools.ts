@@ -623,6 +623,14 @@ export const tools: Tool[] = [
     icon: "🎲",
   },
   {
+    slug: "bingo-number-generator",
+    name: "Bingo Number Generator",
+    description:
+      "Call bingo numbers for 75-ball US or 90-ball UK games. Auto-call, voice, and a live master board — no repeats.",
+    category: "randomizers",
+    icon: "🎱",
+  },
+  {
     slug: "list-shuffler",
     name: "List Shuffler",
     description: "Randomly shuffle any list into a new order.",

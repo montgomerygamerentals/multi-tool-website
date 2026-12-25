@@ -1171,6 +1171,16 @@ export const toolExamples: Record<string, ToolExample[]> = {
       body: "Two six-sided dice sum from 2–12 with 7 as the most common total. A d20 is uniform 1–20 if the roller is fair. Rolling many dice at once is for damage totals and classroom expected-value demos, not for replacing a missing physical die in a tournament that requires physical dice.",
     },
   ],
+  "bingo-number-generator": [
+    {
+      title: "75-ball church hall night",
+      body: "Leave the mode on 75-ball (US). Project the page, enable voice if the room can hear the laptop, and use Draw Number for a paced game — or Auto-Call at 8s so the caller can also check cards. The B-I-N-G-O board shows what is already out so late arrivals can catch up.",
+    },
+    {
+      title: "90-ball UK practice with auto-call",
+      body: "Switch to 90-ball (UK), set the interval to 5s, and Start Auto-Call. Pause when you need a break; the pool never repeats a number. Copy Called Numbers after a practice game if you want a transcript for scoring drills.",
+    },
+  ],
   "list-shuffler": [
     {
       title: "Meetup lightning-talk order",

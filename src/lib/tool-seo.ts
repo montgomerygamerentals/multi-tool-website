@@ -936,6 +936,11 @@ const seo: Record<string, ToolSeo> = {
     description:
       "Roll virtual dice with a chosen number of dice and sides, including d6 and d20. For tabletop games and classrooms.",
   },
+  "bingo-number-generator": {
+    title: "Bingo Number Generator — 75 & 90 Ball Caller",
+    description:
+      "Free bingo number caller for 75-ball US and 90-ball UK games. Auto-call, optional voice, live board, and no-repeat draws in your browser.",
+  },
   "list-shuffler": {
     title: "List Shuffler",
     description:
